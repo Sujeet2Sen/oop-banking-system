@@ -2,10 +2,20 @@ package sbi_Bank;
 
 public class Account {
 
-    private int accountNumber;
-    private String accountHolderName;
-    private double balance;
 
+	// using encapsulation to hide the data members and provide public methods to access and modify them
+	private int accountNumber;
+	private String accountHolderName;
+	private double balance;
+	
+	@Override
+	public String toString() {
+		return "Account No: " + accountNumber +
+				", Name: " + accountHolderName +
+				", Balance: " + balance + " Rs";
+	}
+
+	
     public Account(int accountNumber, String accountHolderName, double balance) {
         this.accountNumber = accountNumber;
         this.accountHolderName = accountHolderName;
@@ -49,5 +59,6 @@ public class Account {
         System.out.println("Account No: " + accountNumber +
                 ", Name: " + accountHolderName +
                 ", Balance: " + balance + " Rs");
-    }
+    
+}
 }
